@@ -1,0 +1,16 @@
+ .site-header{height:var(--header-height);padding:0 var(--page-gutter);position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:var(--header-bg);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.wordmark{font-family:var(--font-display);font-size:13px;font-weight:800;letter-spacing:-.04em}
+.desktop-nav{display:flex;align-items:center;gap:36px;margin-left:70px}
+.desktop-nav a,.header-contact{font-size:11px;color:var(--muted);transition:color .2s}
+.desktop-nav a:hover,.desktop-nav a.is-active,.header-contact:hover{color:var(--fg)}
+.header-actions{display:flex;align-items:center;gap:24px}
+.header-contact{color:var(--fg)}
+.header-contact span{color:var(--blue);margin-left:5px}
+.theme-toggle{width:36px;height:36px;display:grid;place-items:center;background:transparent;border:1px solid var(--line);border-radius:50%;transition:border-color .2s,transform .3s}
+.theme-toggle:hover{border-color:var(--blue);transform:rotate(12deg)}
+.theme-toggle svg{width:15px;height:15px;fill:none;stroke:var(--fg);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.theme-toggle .icon-sun{display:none}
+:root[data-theme="light"] .theme-toggle .icon-sun{display:block}
+:root[data-theme="light"] .theme-toggle .icon-moon{display:none}
+.menu-toggle{display:none}
+.mobile-menu{display:none}

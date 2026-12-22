@@ -1,0 +1,4 @@
+h1,h2,h3{font-family:var(--font-display);letter-spacing:-.065em;font-weight:600}
+.eyebrow,.project-type,.timeline-date,.index-topline,.index-foot,.hero-bottom,.foundation-label,.foundation-note,.tools-strip>span,.work-disclaimer,.contacts-kicker,.contact-card-top,.closing-bottom,.project-index{font-family:var(--font-mono);text-transform:uppercase;letter-spacing:.09em}
+.eyebrow{display:flex;align-items:center;gap:10px;font-size:10px;color:var(--muted)}
+.eyebrow-dot{width:7px;height:7px;border-radius:50%;background:var(--blue);display:inline-block;flex:none}
